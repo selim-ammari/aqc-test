@@ -11,13 +11,13 @@ flowchart LR
         ROLL[Rolls Table]
     end
 
-    API[Next.js API Route<br/>/api/rolls/:id/defects] --> DB
+    API[Next.js API Route /api/rolls/:id/defects] --> DB
     API --> DB
     DB --> API
 
     API -->|JSON summary & defects| CONTEXT[Context API State]
 
-    CONTEXT --> CHART[React Chart<br/>(defects by type)]
-    CONTEXT --> KONVA[React-Konva Canvas<br/>(defects on roll map)]
+    CONTEXT --> CHART[React Chart (defects by type)]
+    CONTEXT --> KONVA[React-Konva Canvas (defects on roll map)]
 
     CHART <--> KONVA
