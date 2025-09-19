@@ -17,7 +17,7 @@ flowchart LR
 
     API -->|JSON summary & defects| CONTEXT[Context API State]
 
-    CONTEXT --> CHART[React Chart (defects by type)]
-    CONTEXT --> KONVA[React-Konva Canvas (defects on roll map)]
+    CONTEXT --> CHART[React Chart - defects by type]
+    CONTEXT --> KONVA[React-Konva Canvas - defects on roll map]
 
     CHART <--> KONVA
